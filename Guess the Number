@@ -1,0 +1,29 @@
+# Guess the Number Game.
+
+import random 
+
+def guess_number():
+    print('Welcome to the Guess the Number Game')
+    print(f"You have only {attempts} attempts to guess the number")
+    
+    number = random.randint(1, 50)
+    attempts = 5
+    
+    for i in range(attempts):
+        try:
+            guess = int(input('Enter your guess: '))
+        except ValueError:
+            print('Please enter a valid number')
+            continue
+            
+        if (guess == number):
+            print('Congratulations!! You guessed the right number')
+            return
+        elif guess < number:
+            print('Too Low!')
+        else:
+            print('Too High!')
+            
+    print(f"Sorry, You have run out of attempts. The number was {number}")
+    
+guess_number()
