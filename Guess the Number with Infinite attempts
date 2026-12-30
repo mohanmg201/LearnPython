@@ -1,0 +1,26 @@
+# A number guessing game that picks a random number from 1 to 10, asks the player to guess it, and gives “Too Low” or “Too High” hints. 
+# It also handles invalid input and congratulates the player when they guess correctly.
+
+import random
+
+number = random.randint(1, 10)
+
+while True:
+    try:
+        guess = int(input("Enter a number from 1 to 10: "))
+    except ValueError:
+        print("Please enter a whole number.")
+        continue
+
+    if not 1 <= guess <= 10:
+        print("Your number must be between 1 and 10.")
+        continue
+
+    if guess == number:
+        break
+    elif guess < number:
+        print("Too Low!")
+    else:
+        print("Too High!")
+
+print("Congratulations!! You have guessed the number.")
