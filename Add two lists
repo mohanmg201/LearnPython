@@ -1,0 +1,12 @@
+# To add two lists of same length.
+
+num1 = [1, 2, 4]
+num2 = [4, 5, 6]
+result = []
+
+if (len(num1) != len(num2)):
+    print("Cannot add two lists of different lengths.")
+else:
+    for i in range(len(num1)):
+        result.append(num1[i] + num2[i])
+    print(result)
