@@ -1,0 +1,19 @@
+# To check if a word is a palindrome or not
+
+word = (input("Enter a word: ")).lower()
+left = 0
+right = len(word) - 1
+is_palindrome = True
+
+while (left < right):
+    if (word[left] != word[right]):
+        is_palindrome = False
+        break
+    
+    left = left + 1
+    right = right - 1
+    
+if (is_palindrome):
+    print(f"{word} is a palindrome.")
+else:
+    print(f"{word} is not a palindrome.")
