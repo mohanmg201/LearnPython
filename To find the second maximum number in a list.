@@ -1,0 +1,19 @@
+# To find the second maximum number in a list.
+
+array = [1, 2, 5, 9, 3, 4, 9]
+max = float("-inf")
+second_max = float("-inf")
+
+for i in range(len(array)):
+    if (array[i] > max):
+        max = array[i]
+        
+for i in range(len(array)):
+    if (array[i] == max):
+        array[i] = 0
+        
+for i in range(len(array)):
+    if (array[i] > second_max):
+        second_max = array[i]
+        
+print(second_max)
