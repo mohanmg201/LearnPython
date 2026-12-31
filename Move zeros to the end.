@@ -1,0 +1,15 @@
+// Program to move zeros to the end.
+
+numbers = [0, 4, 0, 2, 7, 0, 3, 9, 1, 0, 0]
+
+zero_count = numbers.count(0)
+non_zero_numbers = []
+
+for number in numbers:
+    if number != 0:
+        non_zero_numbers.append(number)
+
+non_zero_numbers.extend([0] * zero_count)
+numbers = non_zero_numbers
+
+print(numbers)
